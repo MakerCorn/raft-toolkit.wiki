@@ -24,5 +24,5 @@ Welcome to the RAFT (Retrieval Augmented Fine-Tuning) Toolkit documentation!
 
 ---
 
-📝 Last updated: $(date +"%Y-%m-%d %H:%M:%S UTC")
+📝 Last updated: 2025-06-18 07:22:20 UTC
 🤖 Auto-generated from repository documentation
