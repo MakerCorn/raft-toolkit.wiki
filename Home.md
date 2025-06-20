@@ -50,6 +50,7 @@ RAFT (Retrieval Augmented Fine-Tuning) is a technique that improves language mod
 
 ### Releases & Changes
 - [Releases](Releases)
+- [Combined Releases](Combined-Releases)
 - [Quality Transition](Quality-Transition)
 
 ### Technical Guides
@@ -70,5 +71,5 @@ RAFT (Retrieval Augmented Fine-Tuning) is a technique that improves language mod
 
 ---
 
-📝 Last updated: 2025-06-20 15:03:55 UTC
+📝 Last updated: 2025-06-20 19:16:10 UTC
 🤖 Auto-generated from repository documentation
